@@ -140,13 +140,13 @@ https://edge55.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Беларусь 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Belarus_5_logo.svg/960px-Belarus_5_logo.svg.png" tvg-id="Belarus5.by" tvg-country="BY" group-title="Беларусь",Беларусь 5
 https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Беларусь 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Belarus_24_logo.svg/960px-Belarus_24_logo.svg.png" tvg-id="Belarus24.by" tvg-country="BY" group-title="Беларусь",Беларусь 24
-https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
+http://192.168.1.1:1234/udp/225.33.23.155:5000
 #EXTINF:-1 group-title="Музыкальные",Сити Эдем Meditation Music
 https://cityeden.catcast.tv/content/47410/index.m3u8
 #EXTINF:-1 tvg-id="138" tvg-logo="http://epg.one/img2/138.png" group-title="Кино и сериалы" ,Комедийное HD
 http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="2483" tvg-logo="http://epg.one/img2/2483.png" group-title="Познавательные" ,Дикая охота HD
-http://iptv.mega.net.ru:8888/Viasat_Sport_HD/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.113:5000
 #EXTINF:-1 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" group-title="Познавательные" ,Живая природа HD
 http://iptv.mega.net.ru:8888/Kino_TV/index.m3u8
 #EXTINF:-1 tvg-id="2772" tvg-logo="http://epg.one/img2/2772.png" group-title="Кино и сериалы" ,Романтичное HD
@@ -158,21 +158,21 @@ http://iptv.mega.net.ru:8888/National_Geographic_HD/index.m3u8
 #EXTINF:-1 tvg-id="2495" tvg-logo="http://epg.one/img2/2495.png" group-title="Познавательные" ,Живая природа HD orig
 http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Общественные", Первый канал
-http://89.33.29.115:8080/Pervikanal/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Общественные", РОССИЯ 1
-http://89.33.29.115:8080/Rossiya_1/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.2:5000
 #EXTINF:-1 group-title="Общественные", Россия HD
 http://89.33.29.115:8080/Rossiya_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Развлекательные", ТНТ
-http://89.33.29.115:8080/TNT/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Развлекательные", ТНТ HD
-http://89.33.29.115:8080/TNTHD/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Новости", РОССИЯ 24
-http://89.33.29.115:8080/Rossiya_24/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Общественные", Россия К
-http://89.33.29.115:8080/Rossiya_K/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.6:5000
 #EXTINF:-1 group-title="Общественные", НТВ HD
-http://89.33.29.115:8080/NTV_HD/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Общественные", НТВ-МИР
 http://89.33.29.115:8080/NTV_Mir/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Общественные", НТВ Право
@@ -182,9 +182,9 @@ http://89.33.29.115:8080/ntvstyle/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", НТВ Сериал
 http://89.33.29.115:8080/ntvserial/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Общественные", РЕН ТВ
-http://89.33.29.115:8080/REN_TV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.11:5000
 #EXTINF:-1 group-title="Познавательные", ЕДА Премиум
-http://89.33.29.115:8080/Eda/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.52:5000
 #EXTINF:-1 group-title="Познавательные", Авто 24
 http://89.33.29.115:8080/Avto_24/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Усадьба
@@ -200,19 +200,19 @@ http://89.33.29.115:8080/Sovershenno_sekretno/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Кто есть кто
 http://89.33.29.115:8080/kto_est_kto/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Наука HD
-http://89.33.29.115:8080/Nauka_2.0/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.65:5000
 #EXTINF:-1 group-title="Познавательные", История
-http://89.33.29.115:8080/Istoriya/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.86:5000
 #EXTINF:-1 group-title="Познавательные", Мужской
 http://89.33.29.115:8080/Muzhskoy/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Живая планета
-http://89.33.29.115:8080/Zhivaya_planeta/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.165:5000
 #EXTINF:-1 group-title="Познавательные", Точка РФ
 http://89.33.29.115:8080/HD_Life/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", ДРАЙВ
-http://89.33.29.115:8080/Drayv/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.148:5000
 #EXTINF:-1 group-title="Познавательные", ОРУЖИЕ
-http://89.33.29.115:8080/Oruzhie/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.88:5000
 #EXTINF:-1 group-title="Общественные", Время
 http://89.33.29.115:8080/Vremya/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Новости", Дождь
@@ -220,87 +220,87 @@ http://89.33.29.115:8080/Dozhd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Новости", НАСТОЯЩЕЕ ВРЕМЯ
 http://89.33.29.115:8080/Nast_vremya/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", ЖИВИ!
-http://89.33.29.115:8080/Zhivi/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.197:5000
 #EXTINF:-1 group-title="Познавательные", ТЕХНО 24
-http://89.33.29.115:8080/Tehno_24/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.57:5000
 #EXTINF:-1 group-title="Познавательные", Кухня ТВ
 http://89.33.29.115:8080/Kuhnya_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", АВТО ПЛЮС
-http://89.33.29.115:8080/Avto_Plyus/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.149:5000
 #EXTINF:-1 group-title="Познавательные", В Мире Животных HD
 http://89.33.29.115:8080/Animal_Family_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Доктор
 http://89.33.29.115:8080/24Dok/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные", Охотник и Рыболов HD
-http://89.33.29.115:8080/Ohotnik_i_Ryibolov_HD/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.51:5000
 #EXTINF:-1 group-title="Познавательные", Планета HD
-http://89.33.29.115:8080/IQ_HD/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.43:5000
 #EXTINF:-1 group-title="Познавательные", Глазами туриста HD
 http://89.33.29.115:8080/Glazami_turista_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Победа HD
 http://89.33.29.115:8080/Pobeda/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Русский бестселлер
-http://89.33.29.115:8080/Russkibesteller/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.50:5000
 #EXTINF:-1 group-title="Кино и сериалы", Русский Иллюзион
-http://89.33.29.115:8080/Russkiy_illyuzion/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.23:5000
 #EXTINF:-1 group-title="Кино и сериалы", РУССКИЙ ДЕТЕКТИВ
-http://89.33.29.115:8080/Russkiy_detektiv/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.51:5000
 #EXTINF:-1 group-title="Кино и сериалы", НСТ
 http://89.33.29.115:8080/NST/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Кино ТВ
-http://89.33.29.115:8080/Kino_TV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.85:5000
 #EXTINF:-1 group-title="Кино и сериалы", Индия
 http://89.33.29.115:8080/ZeeTV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Дорама
-http://89.33.29.115:8080/dorama_hd/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.237:5000
 #EXTINF:-1 group-title="Кино и сериалы", ИНДИЙСКОЕ КИНО
 http://89.33.29.115:8080/Indiya_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", КИНОСЕРИЯ
 http://89.33.29.115:8080/Mnogo_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Мужское Кино HD
-http://89.33.29.115:8080/Muzhskoe_kino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.41:5000
 #EXTINF:-1 group-title="Кино и сериалы", Киномикс HD
-http://89.33.29.115:8080/Kino_plyus/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы", Кинокомедия HD
-http://89.33.29.115:8080/Komediya_TV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.25:5000
 #EXTINF:-1 group-title="Кино и сериалы", НАШЕ НОВОЕ КИНО
-http://89.33.29.115:8080/Nashe_novoe_kino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.43:5000
 #EXTINF:-1 group-title="Кино и сериалы", РОДНОЕ КИНО
-http://89.33.29.115:8080/Nashe_kino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.42:5000
 #EXTINF:-1 group-title="Кино и сериалы", КИНОХИТ
-http://89.33.29.115:8080/Kinohit/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.105:5000
 #EXTINF:-1 group-title="Кино и сериалы", Киноужас HD
 http://89.33.29.115:8080/kinoujas_tv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Премиальное HD
 http://89.33.29.115:8080/Kino_premium_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", КИНОПРЕМЬЕРА HD
-http://89.33.29.115:8080/HD_Kino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.108:5000
 #EXTINF:-1 group-title="Кино и сериалы", Иллюзион+
-http://89.33.29.115:8080/Illyuzion/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.22:5000
 #EXTINF:-1 group-title="Кино и сериалы", Кинопоказ
 http://89.33.29.115:8080/Kinopokaz/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", TV1000 Русское кино
-http://89.33.29.115:8080/TV1000russkoekino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.68:5000
 #EXTINF:-1 group-title="Кино и сериалы", Еврокино
-http://89.33.29.115:8080/Evrokino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.37:5000
 #EXTINF:-1 group-title="Кино и сериалы", Кинозал! СССР
 http://89.33.29.115:8080/sssr_kino/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", РЕТРО
-http://89.33.29.115:8080/Retro/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.48:5000
 #EXTINF:-1 group-title="Кино и сериалы", Страшное HD
-http://89.33.29.115:8080/StrashnoeHD/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.32:5000
 #EXTINF:-1 group-title="Кино и сериалы", СТРАХ HD
 http://89.33.29.115:8080/strah_hd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спортивные", Л
 http://89.33.29.115:8080/UFC_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спортивные", Русский Экстрим
-http://89.33.29.115:8080/Russkiy_ekstrim/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.136:5000
 #EXTINF:-1 group-title="Кино и сериалы", Романтичное HD
 http://89.33.29.115:8080/Semeynoe_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Наше крутое HD
 http://89.33.29.115:8080/Nashe_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Дом Кино
-http://89.33.29.115:8080/Dom_kino/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.33:5000
 #EXTINF:-1 group-title="Кино и сериалы", Капитан Фантастика
 http://89.33.29.115:8080/Ginger_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Остросюжетное HD
@@ -314,23 +314,21 @@ http://89.33.29.115:8080/pro_lyubov/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", РУССКАЯ КОМЕДИЯ
 http://89.33.29.115:8080/russkaya_komedia/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Развлекательные", Сарафан
-http://89.33.29.115:8080/Sarafan/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.107:5000
 #EXTINF:-1 group-title="Развлекательные", КВН ТВ
-http://89.33.29.115:8080/KVN_TV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.168:5000
 #EXTINF:-1 group-title="Развлекательные", Перец International
 http://89.33.29.115:8080/Peretz_int/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Общественные", Домашний
-http://89.33.29.115:8080/Domashniy/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Общественные", Пятый Канал
 http://89.33.29.115:8080/5_kanal/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Общественные", Звезда
-http://89.33.29.115:8080/Zvezda/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Развлекательные", Че
-http://89.33.29.115:8080/Che/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.225:5000
 #EXTINF:-1 group-title="Развлекательные", Ю
-http://89.33.29.115:8080/UTV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.222:5000
 #EXTINF:-1 group-title="Развлекательные", ПЯТНИЦА
-http://89.33.29.115:8080/Pyatnitsa/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Новости", РБК
 http://89.33.29.115:8080/RBK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Украина", НТН
@@ -343,50 +341,34 @@ http://89.33.29.115:8080/EspresoTVUA/mono.m3u8
 http://89.33.29.115:8080/Inter/mono.m3u8
 #EXTINF:-1 group-title="Украина", СТБ UA
 http://89.33.29.115:8080/STB/mono.m3u8
-#EXTINF:-1 group-title="Детские", В гостях у сказки
-http://189.33.29.115:8080/v_gostyax_u_skaski/1tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="Детские", Мульт
-http://189.33.29.115:8080/Mult/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", Мультиландия
-http://189.33.29.115:8080/Multimaniya/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", Мама
-http://189.33.29.115:8080/mama_tv/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", Солнце
-http://189.33.29.115:8080/Disney_rus/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", СТС Love
-http://189.33.29.115:8080/STS_Love/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", СТС KIDS
-http://189.33.29.115:8080/sts_kids_hd/tracks-v1a1/1mono.m3u8
-#EXTINF:-1 group-title="Детские", Детский мир
-http://189.33.29.115:8080/Teleklub/tracks-v1a1/1mono.m3u8
 #EXTINF:-1 group-title="Музыкальные", Шансон ТВ
-http://89.33.29.115:8080/ShansonTV/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.118:5000
 #EXTINF:-1 group-title="Музыкальные", Ля-минор
-http://89.33.29.115:8080/Lya-minor/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.119:5000
 #EXTINF:-1 group-title="Музыкальные", Европа Плюс ТВ
 http://89.33.29.115:8080/Evropa_Plyus_TV/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыкальные", Bridge TV Фрэш
 http://89.33.29.115:8080/Bridge_TV_HD/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыкальные", Ностальгия
-http://89.33.29.115:8080/Nostalgiya/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.85:5000
 #EXTINF:-1 group-title="Музыкальные", ТНТ MUSIC
-http://89.33.29.115:8080/TNT_Music/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.114:5000
 #EXTINF:-1 group-title="Общественные",Первый канал
-http://195.64.140.147:10001/991
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Общественные",Россия 1
-http://195.64.140.147:10002/992
+http://192.168.1.1:1234/udp/225.77.225.2:5000
 #EXTINF:-1 group-title="Общественные",Россия К
-http://195.64.140.147:10006/996
+http://192.168.1.1:1234/udp/225.77.225.6:5000
 #EXTINF:-1 group-title="Новости",Россия 24
-http://195.64.140.147:10007/997
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Общественные",НТВ
-http://195.64.140.147:10004/994
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ
-http://195.64.140.147:10020/9920
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Сериал
 http://195.64.140.147:10073/73
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Хит
-http://195.64.140.147:10074/74
+http://192.168.1.1:1234/udp/225.33.23.198:5000
 #EXTINF:-1 group-title="Общественные",НТВ Стиль
 http://195.64.140.147:10173/173
 #EXTINF:-1 group-title="Общественные",НТВ Право
@@ -394,129 +376,127 @@ http://195.64.140.147:10181/181
 #EXTINF:-1 group-title="Общественные",Пятый Канал
 http://195.64.140.147:10005/995
 #EXTINF:-1 group-title="Общественные",РЕН ТВ
-http://195.64.140.147:10011/9911
+http://192.168.1.1:1234/udp/225.77.225.11:5000
 #EXTINF:-1 group-title="Познавательные",Охота и Рыбалка
-http://195.64.140.147:10039/39
+http://192.168.1.1:1234/udp/225.33.23.67:5000
 #EXTINF:-1 group-title="Познавательные",Оружие
-http://195.64.140.147:10160/160
+http://192.168.1.1:1234/udp/225.33.23.88:5000
 #EXTINF:-1 group-title="Познавательные",Моя Планета
-http://195.64.140.147:10161/161
+http://192.168.1.1:1234/udp/225.33.23.58:5000
 #EXTINF:-1 group-title="Познавательные",Охотник и Рыболов
-http://195.64.140.147:10162/162
+http://192.168.1.1:1234/udp/225.33.53.51:5000
 #EXTINF:-1 group-title="Познавательные",Большая Азия
-http://195.64.140.147:10175/175
+http://192.168.1.1:1234/udp/225.33.53.91:5000
 #EXTINF:-1 group-title="Познавательные",Наука
-http://195.64.140.147:10176/176
+http://192.168.1.1:1234/udp/225.33.23.65:5000
 #EXTINF:-1 group-title="Познавательные",Доктор
 http://195.64.140.147:10177/177
 #EXTINF:-1 group-title="Познавательные",Живи
-http://195.64.140.147:10178/178
+http://192.168.1.1:1234/udp/225.33.23.197:5000
 #EXTINF:-1 group-title="Познавательные",Дикий
-http://195.64.140.147:10139/139
+http://192.168.1.1:1234/udp/225.33.23.113:5000
 #EXTINF:-1 group-title="Познавательные",Загородная Жизнь
 http://195.64.140.147:10180/180
 #EXTINF:-1 group-title="Новости",CGTN Русский
 http://195.64.140.147:10182/182
 #EXTINF:-1 group-title="Познавательные",Диалоги о Рыбалке
-http://195.64.140.147:10117/117
+http://192.168.1.1:1234/udp/225.33.53.87:5000
 #EXTINF:-1 group-title="Познавательные",Поехали!
 http://195.64.140.147:10168/168
 #EXTINF:-1 group-title="Познавательные",Зоопарк
 http://195.64.140.147:10170/170
 #EXTINF:-1 group-title="Познавательные",Здоровое ТВ
-http://195.64.140.147:10171/171
+http://192.168.1.1:1234/udp/225.33.23.71:5000
 #EXTINF:-1 group-title="Общественные",ОТР
 http://195.64.140.147:10009/999
 #EXTINF:-1 group-title="Общественные",ТВЦ
 http://195.64.140.147:10010/9910
 #EXTINF:-1 group-title="Религиозные",СПАС
-http://195.64.140.147:10012/12
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://195.64.140.147:10013/9913
+http://192.168.1.1:1234/udp/225.77.225.13:5000
 #EXTINF:-1 group-title="Кино и сериалы",ТВ3
-http://195.64.140.147:10014/9914
+http://192.168.1.1:1234/udp/225.77.225.15:5000
 #EXTINF:-1 group-title="Развлекательные",Пятница
-http://195.64.140.147:10015/9915
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Общественные",Звезда
-http://195.64.140.147:10016/9916
-#EXTINF:-1 group-title="Общественные",Домашний
-http://195.64.140.147:10018/18
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Общественные",Мир
-http://195.64.140.147:10019/19
+http://192.168.1.1:1234/udp/225.77.225.18:5000
 #EXTINF:-1 group-title="Развлекательные",Ю
-http://195.64.140.147:10021/9921
+http://192.168.1.1:1234/udp/225.33.23.222:5000
 #EXTINF:-1 group-title="Познавательные",Телекафе
 http://195.64.140.147:10026/26
 #EXTINF:-1 group-title="Познавательные",Усадьба
 http://195.64.140.147:10028/28
 #EXTINF:-1 group-title="Познавательные",Авто плюс
-http://195.64.140.147:10029/29
+http://192.168.1.1:1234/udp/225.33.23.149:5000
 #EXTINF:-1 group-title="Развлекательные",Суббота
 http://195.64.140.147:10041/41
 #EXTINF:-1 group-title="Кино и сериалы",Киносемья
-http://195.64.140.147:10042/42
+http://192.168.1.1:1234/udp/225.33.53.106:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киноужас
 http://195.64.140.147:10043/43
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс
-http://195.64.140.147:10044/44
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киносвидание
-http://195.64.140.147:10045/45
+http://192.168.1.1:1234/udp/225.33.53.107:5000
 #EXTINF:-1 group-title="Кино и сериалы",Кинохит
-http://195.64.140.147:10046/46
+http://192.168.1.1:1234/udp/225.33.53.105:5000
 #EXTINF:-1 group-title="Кино и сериалы",Кинокомедия
-http://195.64.140.147:10047/47
+http://192.168.1.1:1234/udp/225.33.23.25:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киносерия
 http://195.64.140.147:10048/48
 #EXTINF:-1 group-title="Кино и сериалы",Индийское Кино
 http://195.64.140.147:10049/49
 #EXTINF:-1 group-title="Кино и сериалы",Родное Кино
-http://195.64.140.147:10052/52
+http://192.168.1.1:1234/udp/225.33.23.42:5000
 #EXTINF:-1 group-title="Кино и сериалы",Наше Новое Кино
-http://195.64.140.147:10053/53
+http://192.168.1.1:1234/udp/225.33.23.43:5000
 #EXTINF:-1 group-title="Кино и сериалы",Настоящее Страшное ТВ
 http://195.64.140.147:10054/54
 #EXTINF:-1 group-title="Кино и сериалы",Синема HD
-http://195.64.140.147:10055/55
+http://192.168.1.1:1234/udp/225.33.23.87:5000
 #EXTINF:-1 group-title="Кино и сериалы",Сапфир
 http://195.64.140.147:10056/56
 #EXTINF:-1 group-title="Кино и сериалы",Дом Кино
-http://195.64.140.147:10057/57
+http://192.168.1.1:1234/udp/225.33.23.33:5000
 #EXTINF:-1 group-title="Кино и сериалы",Классика Кино
 http://195.64.140.147:10061/61
 #EXTINF:-1 group-title="Кино и сериалы",TV1000 Русское Кино
-http://195.64.140.147:10069/69
+http://192.168.1.1:1234/udp/225.33.53.68:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский Бестселлер
-http://195.64.140.147:10075/75
+http://192.168.1.1:1234/udp/225.33.23.50:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский Роман
-http://195.64.140.147:10076/9976
+http://192.168.1.1:1234/udp/225.33.53.69:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский Детектив
-http://195.64.140.147:10077/77
+http://192.168.1.1:1234/udp/225.33.23.51:5000
 #EXTINF:-1 group-title="Кино и сериалы",Мосфильм. Золотая коллекция
 http://195.64.140.147:10078/78
 #EXTINF:-1 group-title="Кино и сериалы",ЕвроКино
-http://195.64.140.147:10088/88
+http://192.168.1.1:1234/udp/225.33.23.37:5000
 #EXTINF:-1 group-title="Кино и сериалы",Мир Сериала
 http://195.64.140.147:10089/89
 #EXTINF:-1 group-title="Кино и сериалы",Иллюзион+
-http://195.64.140.147:10090/90
+http://192.168.1.1:1234/udp/225.33.23.22:5000
 #EXTINF:-1 group-title="Кино и сериалы",Любимое Кино
-http://195.64.140.147:10091/91
+http://192.168.1.1:1234/udp/225.33.23.173:5000
 #EXTINF:-1 group-title="Кино и сериалы",Комедия
-http://195.64.140.147:10092/92
+http://192.168.1.1:1234/udp/225.33.23.166:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский Иллюзион
-http://195.64.140.147:10093/93
+http://192.168.1.1:1234/udp/225.33.23.23:5000
 #EXTINF:-1 group-title="Познавательные",Авто 24
 http://195.64.140.147:10118/118
 #EXTINF:-1 group-title="Развлекательные",КВН ТВ
-http://195.64.140.147:10138/138
+http://192.168.1.1:1234/udp/225.33.23.168:5000
 #EXTINF:-1 group-title="Развлекательные",СТС Love
-http://195.64.140.147:10140/140
+http://192.168.1.1:1234/udp/225.33.23.20:5000
 #EXTINF:-1 group-title="Кино и сериалы",Победа
 http://195.64.140.147:10141/141
 #EXTINF:-1 group-title="Общественные",Продвижение
 http://195.64.140.147:10142/142
 #EXTINF:-1 group-title="Общественные",Звезда+
-http://195.64.140.147:10155/155
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Познавательные",Арсенал HD
 http://195.64.140.147:10157/157
 #EXTINF:-1 group-title="Кино и сериалы",Союзный
@@ -524,7 +504,7 @@ http://195.64.140.147:10164/164
 #EXTINF:-1 group-title="Общественные",Время
 http://195.64.140.147:10166/166
 #EXTINF:-1 group-title="Музыкальные",Ностальгия
-http://195.64.140.147:10167/167
+http://192.168.1.1:1234/udp/225.33.23.85:5000
 #EXTINF:-1 group-title="Познавательные",Психология 21
 http://195.64.140.147:10174/174
 #EXTINF:-1 group-title="Познавательные",Наша Тема
@@ -534,45 +514,25 @@ http://195.64.140.147:10185/185
 #EXTINF:-1 group-title="Региональные",Санкт-Петербург
 http://195.64.140.147:10186/186
 #EXTINF:-1 group-title="Новости",МИР 24
-http://195.64.140.147:10187/187
+http://192.168.1.1:1234/udp/225.33.23.13:5000
 #EXTINF:-1 group-title="Музыкальные",Жара
-http://195.64.140.147:10202/202
+http://192.168.1.1:1234/udp/225.33.53.95:5000
 #EXTINF:-1 group-title="Развлекательные",Сарафан
-http://195.64.140.147:10203/203
+http://192.168.1.1:1234/udp/225.33.23.107:5000
 #EXTINF:-1 group-title="Региональные",Москва Доверие
 http://195.64.140.147:10189/189
 #EXTINF:-1 group-title="Музыкальные",МузТВ
-http://195.64.140.147:10017/17
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Музыкальные",Европа плюс ТВ
 http://195.64.140.147:10036/36
 #EXTINF:-1 group-title="Музыкальные",Шансон ТВ
-http://195.64.140.147:10195/195
+http://192.168.1.1:1234/udp/225.33.23.118:5000
 #EXTINF:-1 group-title="Музыкальные",Музыка Первого
 http://195.64.140.147:10196/196
 #EXTINF:-1 group-title="Музыкальные",Bridge TV Русский Хит
-http://195.64.140.147:10194/194
+http://192.168.1.1:1234/udp/225.33.23.129:5000
 #EXTINF:-1 group-title="Музыкальные",ТНТ Music
-http://195.64.140.147:10201/201
-#EXTINF:-1 group-title="Детские",Солнце
-http://195.64.140.147:10027/-27
-#EXTINF:-1 group-title="Детские",Карусель
-http://195.64.140.147:10008/-998
-#EXTINF:-1 group-title="Детские",О!
-http://195.64.140.147:10124/-124
-#EXTINF:-1 group-title="Детские",МАМА
-http://195.64.140.147:10127/-127
-#EXTINF:-1 group-title="Детские",СТС Kids
-http://195.64.140.147:10129/-129
-#EXTINF:-1 group-title="Детские",Уникум
-http://195.64.140.147:10131/-131
-#EXTINF:-1 group-title="Детские",Мульт
-http://195.64.140.147:10132/-132
-#EXTINF:-1 group-title="Детские",Бобёр
-http://195.64.140.147:10163/-163
-#EXTINF:-1 group-title="Детские",Мультимузыка
-http://195.64.140.147:10134/-134
-#EXTINF:-1 group-title="Детские",Мультиландия
-http://195.64.140.147:10135/-135
+http://192.168.1.1:1234/udp/225.33.23.114:5000
 #EXTINF:-1 tvg-name="Хуго 2" tvg-logo="https://i.imgur.com/yb3xjOZ.png" tvg-id="Hugo2.mk" tvg-chno="9" tvg-country="MK" group-title="Зарубежные",Хуго 2
 http://fta.hugo.mk:1935/live/tvhugo/stream/2.m3u8
 #EXTINF:-1 tvg-name="Муз-ТВ" tvg-logo="https://i.imgur.com/Ml3qqOF.png" tvg-id="MuzTV.ru" tvg-chno="21" tvg-country="RU" group-title="Музыкальные",Муз-ТВ Ⓢ
@@ -594,35 +554,33 @@ https://stream.smotrim.ru/hls/vesti_fm/playlist.m3u8?entity=channel&id=199&sign=
 #EXTINF:-1 tvg-name="Соловьёв Live" tvg-logo="https://i.imgur.com/v0OYe1d.png" tvg-id="SolovyovLive.ru" tvg-country="RU" group-title="Новости",Соловьёв Live
 https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
 #EXTINF:-1 group-title="Общественные",Первый канал HD
-https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=l1KrjyHiwNvorUvS5M89BA&e=2089930019&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Общественные",НТВ HD
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=ZBRNYkYbulkm3fbTB4HPkA&e=2089930019&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ HD
-https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=wjRAREPCRVuKyqKNONnX8A&e=2089930020&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ4 HD
-https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=WtZxDOlOKwuDX36QiUQgzA&e=2089930021&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.226:5000
 #EXTINF:-1 group-title="Региональные",Москва-24
 https://bl.rutube.ru/livestream/ca70d39eba2e8771358bbcb4bfbad860/index.m3u8?s=rgvArUVeu9g7UD9ljRo6OQ&e=2089930021&scheme=https
 #EXTINF:-1 group-title="Развлекательные",Пятница HD
-https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=tl06bOXBb205GP5nnrRNaA&e=2089930021&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Кино и сериалы",ТВ3 HD
-https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=9gDRGSB35J6n8jwxXoNxlQ&e=2089930022&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.15:5000
 #EXTINF:-1 group-title="Развлекательные",Суббота!
 https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?s=UQBpuGJJaZfT1CdAypYXrw&e=2089930024&scheme=https
 #EXTINF:-1 group-title="Развлекательные",Ю
-https://bl.rutube.ru/livestream/5c9327074e25ca86f3111d4085cbbb65/index.m3u8?s=d4XJH7SRQ12nDEkTxJhs4Q&e=2089930025&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.222:5000
 #EXTINF:-1 group-title="Познавательные",Нано ТВ
 https://bl.rutube.ru/livestream/cf958b6c9ae4504be5fc2c1de358a017/index.m3u8?s=vnrT3_PRbgWDWfif52B-eg&e=2089930026&scheme=https
 #EXTINF:-1 group-title="Познавательные",Охотник и рыболов
-https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=GjLlSrZjFYznnWt1QC359A&e=2089930026&scheme=https
+http://192.168.1.1:1234/udp/225.33.53.51:5000
 #EXTINF:-1 group-title="Познавательные",Загородный International
 https://bl.rutube.ru/livestream/406973c72e9d0449feef05ef7811ad01/index.m3u8?s=OuaOLSZZb_XQEKLeS6aeGQ&e=2089930030&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы",Тайна
 https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=MrHQn3zt3WsJS_rKSP8Q2A&e=2089930031&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы",Киножелезо
 https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=kyn9h7BTW1TX5bt-OZDe7A&e=2089930031&scheme=https
-#EXTINF:-1 group-title="Детские",Кинолаффка
-https://1bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=6QO55X_GZ_cqmjpchzxuLw&e=2089930032&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы",Кино и Жизнь
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=kTqvpKB0a3QGEALgeM2cPw&e=2089930033&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы",Фильмач
@@ -641,8 +599,6 @@ https://bl.rutube.ru/livestream/55fec7f2c11f4decc66568fca39f26b2/index.m3u8?s=SX
 https://bl.rutube.ru/livestream/39c5bfe012402990e6402eded8bdc761/index.m3u8?s=R_LOfdMYFxepGX-Ir1StaQ&e=2089930041&scheme=https
 #EXTINF:-1 group-title="Кино и сериалы",Союзный
 https://bl.rutube.ru/livestream/46c03b7f1a7255326900f4a60a9b44e0/index.m3u8?s=SrpO97IzIhUbgQZ_ygFyug&e=2089930042&scheme=https
-#EXTINF:-1 group-title="Детские",Плюс минус 16
-https://1bl.rutube.ru/livestream/99d4597cea881a27cf7dd6e65a74dade/index.m3u8?s=kK0Og6KsgznkBS9xUV1HSQ&e=2089930042&scheme=https
 #EXTINF:-1 group-title="Региональные",Сургут 86 FHD
 https://bl.rutube.ru/livestream/813dc0c5a944559e7e52b840d09a84f6/index.m3u8?s=Ae9KRGp0_VkE6m7lg8I52w&e=2089930043&scheme=https
 #EXTINF:-1 group-title="Региональные",Сургут 1 FHD
@@ -680,7 +636,7 @@ https://bl.rutube.ru/livestream/37d722b7752cd193a3f94d71cc9d60f5/index.m3u8?s=r1
 #EXTINF:-1 group-title="Региональные",Среда
 https://bl.rutube.ru/livestream/5fa486bf465c8735fff9f41b372610cc/index.m3u8?s=809U7LDUaz49y4d-JIRLvg&e=2089930050&scheme=https
 #EXTINF:-1 group-title="Общественные",Звезда
-https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=F5l5KOUqFCanvuBxx_bF0w&e=2089930051&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Региональные",Сангат
 https://bl.rutube.ru/livestream/dce1080977de5e89dcbd1dd24d014b4e/index.m3u8?s=ADY95oVnT9GI1gshr5ZoBQ&e=2089930051&scheme=https
 #EXTINF:-1 group-title="Региональные",Волга
@@ -710,11 +666,11 @@ https://bl.rutube.ru/livestream/9b482361d6c845f7d70eafc98356d8bf/index.m3u8?s=tU
 #EXTINF:-1 group-title="Региональные",ВЕТТА 24
 https://bl.rutube.ru/livestream/3053eeaecc60e0adef57b81d3498fdd0/index.m3u8?s=3JVMGx-_cYukSrnLCKU3kg&e=2089930058&scheme=https
 #EXTINF:-1 group-title="Новости",Мир 24
-https://bl.rutube.ru/livestream/43269ba8fb179e298b1e497f557e8d2d/index.m3u8?s=LXnudUd_jZeBvKRZmYceow&e=2089930060&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.13:5000
 #EXTINF:-1 group-title="Общественные",Мир
-https://bl.rutube.ru/livestream/afef67d151b5a607dee1ef0aa299a52c/index.m3u8?s=cIs5I-w3voEvSRnUZ1ksYA&e=2089930061&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.18:5000
 #EXTINF:-1 group-title="Региональные",Губерния 33
-https://bl.rutube.ru/livestream/52a1592710d8803b0570bfef9d2fbeff/index.m3u8?s=1W6exwEGiQBRU9B58-6tgA&e=2089930061&scheme=https
+http://192.168.1.1:1234/udp/239.1.24.210:5000
 #EXTINF:-1 group-title="Региональные",Рифей-ТВ
 https://bl.rutube.ru/livestream/57486bf8e1c01d16a5a939c463867fab/index.m3u8?s=6F3aykymhviKZwWS0-j20A&e=2089930061&scheme=https
 #EXTINF:-1 group-title="Развлекательные",Мой мир
@@ -724,7 +680,7 @@ https://bl.rutube.ru/livestream/f372aa2aff09518d050ecdf70956012c/index.m3u8?s=yC
 #EXTINF:-1 group-title="Региональные",Своё ТВ Ставрополь
 https://bl.rutube.ru/livestream/1932f750f00f3a742a1d90c62d0076ad/index.m3u8?s=XwfX_jvNByFRZFJ7kNdlkQ&e=2089930063&scheme=https
 #EXTINF:-1 group-title="Региональные",Вместе-РФ
-https://bl.rutube.ru/livestream/f6a6d5c955180d0d0f80c66d0b6150d3/index.m3u8?s=UAG_0MkJJiAbbaFnoL8Hsw&e=2089930064&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.17:5000
 #EXTINF:-1 group-title="Общественные",Продвижение
 https://bl.rutube.ru/livestream/ff5c11c9a51750f5d33427762abc315c/index.m3u8?s=mqjGhe26l0dOQTNYhlLTRg&e=2089930064&scheme=https
 #EXTINF:-1 group-title="Региональные",Импульс Севера
@@ -776,29 +732,17 @@ https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=xD
 #EXTINF:-1 group-title="Региональные",Канал 12
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=rH7ohmsL7iBsuGqkbqUTyg&e=2089930076&scheme=https
 #EXTINF:-1 group-title="Религиозные",Спас
-https://bl.rutube.ru/livestream/2bbfa9ebf9d79ade480d7281fcef1008/index.m3u8?s=-zmaAZsI4N5D8AYi6blZmw&e=2089930077&scheme=https
-#EXTINF:-1 group-title="Детские",Наше Аниме
-https://1bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=cTceRbbzNjvWlkxnt_hg9A&e=2089930077&scheme=https
-#EXTINF:-1 group-title="Детские",Мультимейшн
-https://1bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=uOR-FjhCxrhKkHzSRm-40Q&e=2089930078&scheme=https
-#EXTINF:-1 group-title="Детские",Мультиландия
-https://1bl.rutube.ru/livestream/6947be59fd96d84b978d8a831f82bc30/index.m3u8?s=CFwKU2j0WZR4BayPqk-5DQ&e=2089930079&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Религиозные",Радость моя
-https://bl.rutube.ru/livestream/9ad2099eed71b4a0e577292c3bfd0708/index.m3u8?s=ivREpC8Ia63Tim1RXswzSQ&e=2089930079&scheme=https
-#EXTINF:-1 group-title="Детские",Смайлик ТВ
-https://1bl.rutube.ru/livestream/2f052691c75d72b3ed7f3c33ea956a41/index.m3u8?s=_Pk6KV4kiqxEjcpt8Q_CXQ&e=2089930080&scheme=https
-#EXTINF:-1 group-title="Детские",Солнце
-https://1bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=aFOH6IRPFVpthFX8YOOfrQ&e=2089930081&scheme=https
-#EXTINF:-1 group-title="Детские",Ключайка
-https://1bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=Li2-7uTTeX3nqZmEdTLDcg&e=2089930082&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.93:5000
 #EXTINF:-1 group-title="Развлекательные",Смотри Радио
 https://bl.rutube.ru/livestream/18eda61a347b781dd765b410133ef33a/index.m3u8?s=f7Q948SPhv5LShOUyDYOzw&e=2089930082&scheme=https
 #EXTINF:-1 group-title="Музыкальные",Жар Птица
-https://bl.rutube.ru/livestream/c93be53cba8a4ba6ac311b395a00f4d5/index.m3u8?s=IeHOJYKWaAtMmgQaerTFDg&e=2089930083&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.157:5000
 #EXTINF:-1 group-title="Музыкальные",МузТВ
-https://bl.rutube.ru/livestream/df6fe73494a26f74da51573fd97b9baa/index.m3u8?s=sniepmZepr65Aedg0xE2pg&e=2089930084&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Музыкальные",ТНТ Music
-https://bl.rutube.ru/livestream/5a294ae1ed12c44c7053301fb5fa9ba0/index.m3u8?s=MiNIYjwBbhC2VAnNtl3U4A&e=2089930086&scheme=https
+http://192.168.1.1:1234/udp/225.33.23.114:5000
 #EXTINF:-1 group-title="Музыкальные",ММТВ
 https://bl.rutube.ru/livestream/965a025e4ebbaf0957415f80c6de8534/index.m3u8?s=KiEn1ABFNH-BUN8YXPiHnA&e=2089930086&scheme=https
 #EXTINF:-1 group-title="Музыкальные",МузСоюз
@@ -808,7 +752,7 @@ https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=d_
 #EXTINF:-1 group-title="Музыкальные",Record Гоп FM
 https://bl.rutube.ru/livestream/b575eaf54bd00d5fb079c55988bc0f24/index.m3u8?s=TKFPvejK6lspXiR8nRZkzQ&e=2089930090&scheme=https
 #EXTINF:-1 group-title="Спортивные",Матч ТВ HD
-https://bl.rutube.ru/livestream/11bbbec75a2ceb8cf446ad16813c6eec/index.m3u8?s=bFh1O9skHUaClmCJs0Fzmw&e=2089930094&scheme=https
+http://192.168.1.1:1234/udp/225.77.225.3:5000
 #EXTINF:-1 group-title="Спортивные",Волейбол
 https://bl.rutube.ru/livestream/cc1b56aa4955a144f324ad58998513bb/index.m3u8?s=ARzl_w7S4jXNGE9565lilg&e=2089930102&scheme=https
 #EXTINF:-1 group-title="Развлекательные",о2тв
@@ -817,8 +761,6 @@ http://77.232.131.211/O2TV/index.m3u8
 http://194.143.148.28:8080/Mir24/mpegts
 #EXTINF:-1 group-title="Региональные",Аист
 http://194.143.148.28:8080/Aist/mpegts
-#EXTINF:-1 group-title="Детские",IPTVPLAY МультСказки HD
-http://15.188.158.65:4040/IPTVPLAYMultSkazki.tv/video.m3u8?token=lqRGka5-YwwqF0
 #EXTINF:-1 group-title="Кино и сериалы",IPTVPLAY ВЕДЬМАК
 http://5.188.158.65:4040/IPTVPLAYVEDMAK.tv/video.m3u8?token=lqRGka5-YwwqF0
 #EXTINF:-1 group-title="Кино и сериалы",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
@@ -827,8 +769,6 @@ http://5.188.158.65:4040/IPTVPLAY10KOROLEVSTVO.tv/video.m3u8?token=lqRGka5-YwwqF
 http://5.188.158.65:4040/IPTVPLAYVOV.tv/video.m3u8?token=lqRGka5-YwwqF0
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Сериалы Скорая помощь
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
-#EXTINF:-1 group-title="Кино и сериалы",НТВ Сериалы Пёс
-https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Сериалы Первый отдел
 https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Сериалы Шеф
@@ -840,29 +780,29 @@ https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",НТВ Сериалы Пять минут тишины
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
 #EXTINF:-1 group-title="Общественные",8 канал
-http://cdn-01.bonus-tv.ru:80/8kanal/tracks-v1a1/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.154:5000
 #EXTINF:-1 group-title="Региональные",Крик-ТВ
 http://cdn-01.bonus-tv.ru:80/kriktv_edge/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Просвещение
-http://cdn-01.bonus-tv.ru:80/prosveschenie_edge/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.79:5000
 #EXTINF:-1 group-title="Развлекательные",Калейдоскоп ТВ
-http://cdn-01.bonus-tv.ru:80/Kaleidoskop_edge/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.167:5000
 #EXTINF:-1 group-title="Региональные",Вместе-РФ
-http://cdn-01.bonus-tv.ru:80/vmesterf/tracks-v1a1/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.17:5000
 #EXTINF:-1 group-title="Общественные",Звезда (+4)
 http://vod.tuva.ru/zvezda/index.m3u8
 #EXTINF:-1 group-title="Развлекательные",Пятница
-http://vod.tuva.ru/friday/index.m3u8
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский Роман
-http://vod.tuva.ru/rusroman/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.69:5000
 #EXTINF:-1 group-title="Кино и сериалы",НСТ
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Еврокино
-http://vod.tuva.ru/eurokino/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.37:5000
 #EXTINF:-1 group-title="Региональные",Тува 24
 http://vod.tuva.ru/tuva24/index.m3u8
 #EXTINF:-1 group-title="Познавательные",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.58:5000
 #EXTINF:-1 group-title="Познавательные",Наука 2.0
 http://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1 group-title="Региональные",4 канал (Екатеринбург)
@@ -871,14 +811,10 @@ http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlis
 http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_Prima/hls/1920x1080@4504/playlist.m3u8
 #EXTINF:-1 group-title="Развлекательные",🔺 INFO 🔺Посмотри!!!
 https://github.com/Dimonovich/TV/releases/download/v1.0.0/1.mp4
-#EXTINF:-1 group-title="Детские",СоюзМультфильм
-http://194.26.229.213/souzmultfilm/1index.m3u8
-#EXTINF:-1 group-title="Детские",Чип и Дейл
-http://194.26.229.213/chip-n-dale-rescue-rangers/1index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс
-http://93.170.254.17/Kinomiks/tracks-v1a1/mono.ts.m3u8
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы",Дорама
-https://fs.uplink.kz/dorama/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+http://192.168.1.1:1234/udp/225.33.23.237:5000
 #EXTINF:-1 group-title="Региональные",ДимГрад 24
 http://live-3.otcnet.ru/dimgrad/index.m3u8
 #EXTINF:-1 group-title="Спортивные",Спортивный
@@ -886,33 +822,33 @@ http://live-3.otcnet.ru/sportivny/index.m3u8
 #EXTINF:-1 group-title="Новости",CGTN Русский
 https://english-livetx.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802_hd.m3u8
 #EXTINF:-1 group-title="Познавательные", Оружие
-http://45.11.139.43:8555/orujie/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.88:5000
 #EXTINF:-1 group-title="Общественные", Время
 http://45.11.139.43:8555/vremya/index.m3u8
 #EXTINF:-1 group-title="Региональные",Осетия Иристон
 http://185.46.48.18:80/iriston/mono.m3u8
 #EXTINF:-1 group-title="Музыкальные",Шансон ТВ
-http://185.46.48.18:80/shanson/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.118:5000
 #EXTINF:-1 group-title="Общественные",Закон ТВ
 http://195.189.60.253/zakon_tv_hd/video.m3u8
 #EXTINF:-1 group-title="Спортивные",Матч! Футбол 1
-http://31.148.5.241/Match_Football_1_HD/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.38:5000
 #EXTINF:-1 group-title="Спортивные",Матч! Футбол 2
-http://31.148.5.241/Match_Football_2_HD/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.39:5000
 #EXTINF:-1 group-title="Спортивные",Матч! Футбол 3
-http://31.148.5.241/Match_Football_3_HD/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.40:5000
 #EXTINF:-1 group-title="Религиозные",Спас
-http://31.148.5.241/kanal_12/index.m3u8
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Общественные",Первый канал
-https://stream8.cinerama.uz/1019/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Познавательные",Первый Космический
 https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Дикая охота HD
-https://stream8.cinerama.uz/1412/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.113:5000
 #EXTINF:-1 group-title="Познавательные",Наука
-https://stream8.cinerama.uz/1248/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.65:5000
 #EXTINF:-1 group-title="Познавательные",Моя Планета
-https://stream8.cinerama.uz/1247/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.58:5000
 #EXTINF:-1 group-title="Познавательные",Живая Природа HD
 https://stream8.cinerama.uz/1411/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Вопросы и Ответы
@@ -920,25 +856,25 @@ https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",В Мире Животных
 https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",История
-https://stream8.cinerama.uz/1266/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.86:5000
 #EXTINF:-1 group-title="Развлекательные",Сарафан
-https://stream8.cinerama.uz/1249/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.107:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киносерия
 https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Кино и сериалы",Киносемья
-https://stream8.cinerama.uz/1234/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.53.106:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс
-https://stream8.cinerama.uz/1233/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы",Кинокомедия
-https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.25:5000
 #EXTINF:-1 group-title="Познавательные",Живи Активно HD
 https://stream8.cinerama.uz/1405/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Познавательные",Живи
-https://stream8.cinerama.uz/1419/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.197:5000
 #EXTINF:-1 group-title="Новости",Казахстан 24
 https://stream8.cinerama.uz/1408/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Общественные",8 Канал
-https://stream8.cinerama.uz/1262/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.154:5000
 #EXTINF:-1 group-title="Музыкальные",СТВ  Музыка HD
 https://stream8.cinerama.uz/1018/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="ДІМ" tvg-logo="https://i.imgur.com/3cjaXIF.png" tvg-id="DIM.ua" tvg-chno="3" tvg-country="UA" group-title="Украина",ДІМ
@@ -950,13 +886,11 @@ https://fs.uplink.kz/ntk/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Казахстан и СНГ",7 канал (Казахстан)
 https://fs.uplink.kz/7_kanal/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Новости",Россия 24
-http://uiptv.do.am/1ufc/000000006/playlist.m3u8
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Познавательные",Моя планета
-http://uiptv.do.am/1ufc/312275719/playlist.m3u8
-#EXTINF:-1 group-title="Общественные",Домашний
-http://uiptv.do.am/1ufc/104487210/playlist.m3u8
+http://192.168.1.1:1234/udp/225.33.23.58:5000
 #EXTINF:-1 group-title="Общественные",Звезда
-http://uiptv.do.am/1ufc/115312670/playlist.m3u8
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Кино и сериалы",Камин ТВ
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 #EXTINF:-1 group-title="Общественные",Первый канал (+1)
@@ -973,18 +907,12 @@ https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R02_OTT_RENTV_REFEY_PERM/varia
 https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R04_OTT_VLG_SARATOV_ROSSIA1/variant.m3u8
 #EXTINF:-1 group-title="Общественные",Россия 1 (+3)
 https://rt-sib-omsk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_SIB_OMSK_ROSSIA1_OMSKOBL/variant.m3u8
-#EXTINF:-1 group-title="Детские",СОЛНЦЕ
-http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/1.m3u8
-#EXTINF:-1 group-title="Детские",СОЛНЦЕ (+2)
-http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_2/1variant.m3u8
-#EXTINF:-1 group-title="Детские",СОЛНЦЕ (+4)
-http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_4/1variant.m3u8
 #EXTINF:-1 group-title="Развлекательные",Супер (+4)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER_4/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Сургут 24
 http://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SURGUT24/variant.m3u8
 #EXTINF:-1 group-title="Развлекательные",Ю
-http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+http://192.168.1.1:1234/udp/225.33.23.222:5000
 #EXTINF:-1 group-title="Развлекательные",Ю (+2)
 https://zabava-htlive.cdn.ngenix.net/hls/CH_U_2/variant.m3u8
 #EXTINF:-1 group-title="Развлекательные",Ю (+4)
@@ -994,7 +922,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U_7/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Москва. Доверие
 https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 #EXTINF:-1 group-title="Музыкальные",Муз ТВ
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Музыкальные",МУЗ ТВ (+2)
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_2/variant.m3u8
 #EXTINF:-1 group-title="Музыкальные",МУЗ ТВ (+4)
@@ -1014,7 +942,7 @@ https://rt-nw-vol-htlive.cdn.ngenix.net/hls/CH_R01_12CHANNEL/variant.m3u8
 #EXTINF:-1 group-title="Региональные",7 канал Красноярск
 https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
 #EXTINF:-1 group-title="Общественные",8 канал
-http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
+http://192.168.1.1:1234/udp/225.33.23.154:5000
 #EXTINF:-1 group-title="Региональные",8 канал (Владивосток)
 https://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
 #EXTINF:-1 group-title="Региональные",8 канал (Красноярский край)
@@ -1054,7 +982,7 @@ https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/v
 #EXTINF:-1 group-title="Региональные",БСТ
 https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_BST/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Вариант V
-https://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VLAD_VARIANT_V/variant.m3u8
+http://192.168.1.1:1234/udp/239.1.24.211:5000
 #EXTINF:-1 group-title="Региональные",Ветта 24 Пермь
 https://rt-ural-perm-htlive.cdn.ngenix.net/hls/CH_R01_OTT_VETTA24_PERM/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Ветта-24
@@ -1076,7 +1004,7 @@ https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_ARGUS/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Городской телеканал Ярославль
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Губерния 33 HD
-http://rt-ct-vlad-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_VLAD_GUBERNIA33/variant.m3u8
+http://192.168.1.1:1234/udp/239.1.24.210:5000
 #EXTINF:-1 group-title="Региональные",Губерния Самара
 https://rt-vlg-samara-htlive.cdn.ngenix.net/hls/CH_R02_GUBERNIA/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Девятка ТВ
@@ -1218,7 +1146,7 @@ https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R02_EFIR24/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Сочи24 HD
 https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8
 #EXTINF:-1 group-title="Религиозные",Спас
-http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Региональные",ТВ-Губерния
 https://rt-ct-vrzh-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_VRZH_TVGUBERNIYA/variant.m3u8
 #EXTINF:-1 group-title="Региональные",ТВ-ИН-Магнитогорск
@@ -1266,19 +1194,19 @@ https://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_YKT/variant.m3u8
 #EXTINF:-1 group-title="Региональные",Ямал-Регион
 https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
 #EXTINF:-1 group-title="Общественные", Первый канал
-http://95.47.155.244:8001/play/a001
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Общественные", Россия 1
-http://95.47.155.244:8001/play/a002
+http://192.168.1.1:1234/udp/225.77.225.2:5000
 #EXTINF:-1 group-title="Общественные", Россия К
-http://95.47.155.244:8001/play/a006
+http://192.168.1.1:1234/udp/225.77.225.6:5000
 #EXTINF:-1 group-title="Новости", Россия 24
-http://95.47.155.244:8001/play/a007
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Развлекательные", ТНТ
-http://95.47.155.244:8001/play/a019
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Общественные", РЕН ТВ
-http://95.47.155.244:8001/play/a011
+http://192.168.1.1:1234/udp/225.77.225.11:5000
 #EXTINF:-1 group-title="Общественные", НТВ
-http://95.47.155.244:8001/play/a004
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Общественные", ПЯТЫЙ КАНАЛ
 http://95.47.155.244:8001/play/a005
 #EXTINF:-1 group-title="Общественные", ОТР
@@ -1286,195 +1214,107 @@ http://95.47.155.244:8001/play/a009
 #EXTINF:-1 group-title="Общественные", ТВЦ
 http://95.47.155.244:8001/play/a010
 #EXTINF:-1 group-title="Религиозные", Спас
-http://95.47.155.244:8001/play/a012
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Развлекательные", СТС
-http://95.47.155.244:8001/play/a013
-#EXTINF:-1 group-title="Общественные", Домашний
-http://95.47.155.244:8001/play/a014
+http://192.168.1.1:1234/udp/225.77.225.13:5000
 #EXTINF:-1 group-title="Кино и сериалы", ТВ3
-http://95.47.155.244:8001/play/a015
+http://192.168.1.1:1234/udp/225.77.225.15:5000
 #EXTINF:-1 group-title="Развлекательные", Пятница
-http://95.47.155.244:8001/play/a016
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Общественные",Звезда
-http://95.47.155.244:8001/play/a017
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Общественные", МИР
-http://95.47.155.244:8001/play/a018
+http://192.168.1.1:1234/udp/225.77.225.18:5000
 #EXTINF:-1 group-title="Региональные", РТС - Абакан
 http://95.47.155.244:8001/play/a022
 #EXTINF:-1 group-title="Развлекательные",7 ТВ HD
 http://95.47.155.244:8001/play/a023
-#EXTINF:-1 group-title="Детские", КАРУСЕЛЬ
-http://95.47.155.244:8001/play/1a008
 #EXTINF:-1 group-title="Музыкальные", МузТВ
-http://95.47.155.244:8001/play/a020
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Спортивные", МАТЧ
 http://95.47.155.244:8001/play/a003
-#EXTINF:-1 group-title="Детские", Маша и Медведь
-https://lbgo.bozztv.com/07/ushba79/1index.m3u8
-#EXTINF:-1 group-title="Детские", Мультфильмы
-https://lbgo.bozztv.com/07/ushba80/1index.m3u8
-#EXTINF:-1 group-title="Детские", СТС Kids
-https://stream8.cinerama.uz/1437/1index.m3u8
-#EXTINF:-1 group-title="Детские", СТС Kids (3)
-http://iptv.mega.net.ru:8888/CTC_Kids/1index.m3u8
-#EXTINF:-1 group-title="Детские", Fan (2)
-http://t1.tv.kvant-telecom.ru:8080/fan/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские", Мама
-https://stream8.cinerama.uz/1244/1index.m3u8
-#EXTINF:-1 group-title="Детские", Мама (3)
-http://iptv.mega.net.ru:8888/Mama/1index.m3u8
-#EXTINF:-1 group-title="Детские", Детский мир
-http://iptv.mega.net.ru:8888/Detskii_mir1/index.m3u8
-#EXTINF:-1 group-title="Детские", Baby Time
-http://109.248.236.51/baby_time/1video.m3u8
-#EXTINF:-1 group-title="Детские", Ducktv
-https://stream8.cinerama.uz/1271/1index.m3u8
-#EXTINF:-1 group-title="Детские", NickToons
-https://stream8.cinerama.uz/1502/1index.m3u8
-#EXTINF:-1 group-title="Детские", Nickelodeon
-https://stream8.cinerama.uz/1500/1index.m3u8
-#EXTINF:-1 group-title="Детские", Смайл
-https://stream8.cinerama.uz/1425/1index.m3u8
-#EXTINF:-1 group-title="Детские", Смайл (2)
-https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/1index.m3u8
-#EXTINF:-1 group-title="Детские", Шаян
-http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/1variant.m3u8
-#EXTINF:-1 group-title="Детские", Шаян (2)
-https://shayan.bonus-tv.ru/cdn/shayan/1index.m3u8
-#EXTINF:-1 group-title="Детские", Мультиландия
-https://stream8.cinerama.uz/1440/1index.m3u8
-#EXTINF:-1 group-title="Детские", Мультимузыка
-http://iptv.mega.net.ru:8888/Mul_timuzika/1index.m3u8
-#EXTINF:-1 group-title="Детские", Рыжий
-https://stream8.cinerama.uz/1407/1index.m3u8
-#EXTINF:-1 group-title="Детские", Уникум
-https://stream8.cinerama.uz/1033/1index.m3u8
-#EXTINF:-1 group-title="Детские", В гостях у сказки
-https://stream8.cinerama.uz/1270/1index.m3u8
-#EXTINF:-1 group-title="Детские", Tiji
-https://stream8.cinerama.uz/1441/1index.m3u8
-#EXTINF:-1 group-title="Детские", Gulli Girl
-https://stream8.cinerama.uz/1445/1index.m3u8
-#EXTINF:-1 group-title="Детские", Капитан Фантастика
-https://stream8.cinerama.uz/1406/1index.m3u8
-#EXTINF:-1 group-title="Детские", Плюс минус 16
-https://media.16pm.ru/live/1index.m3u8
-#EXTINF:-1 tvg-id="ani" tvg-logo="https://iptvx.one/picons/ani.png" group-title="Детские",Ani
-http://iptv.mega.net.ru:8888/Ani/1index.m3u8
-#EXTINF:-1 tvg-id="multimania" tvg-logo="https://iptvx.one/picons/multimania.png" group-title="Детские" ,Мультиландия
-http://fs.uplink.kz/multilandia/tracks-v1a1/1mono.ts.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="o_" tvg-logo="https://iptvx.one/picons/o_.png" group-title="Детские" ,О!
-http://fs.uplink.kz/o/tracks-v1a1/1mono.ts.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="radost-moya" tvg-logo="https://iptvx.one/picons/radost-moya.png" group-title="Детские" ,Радость моя
-http://radm.mediacdn.ru/cdn/radost/1playlist_sdhigh.m3u8
-#EXTINF:-1 tvg-id="sts-kids-hd" tvg-logo="https://iptvx.one/picons/sts-kids-hd.png" group-title="Детские" ,СТС Kids
-http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/1video.m3u8
-#EXTINF:-1 tvg-id="sts-kids-hd" tvg-logo="https://iptvx.one/picons/sts-kids-hd.png" group-title="Детские" ,СТС Kids HD
-http://iptv.mega.net.ru:8888/CTC_Kids_HD/1index.m3u8
-#EXTINF:-1 tvg-id="solnce" tvg-logo="https://iptvx.one/picons/solnce.png" group-title="Детские" ,Солнце
-http://tv.mediacdn.ru/live/solntse/1playlist_3000k.m3u8
-#EXTINF:-1 tvg-id="solnce" tvg-logo="https://iptvx.one/picons/solnce.png" group-title="Детские" ,Солнце
-https://tv.mediacdn.ru/live/solntse/1playlist_3000k.m3u8
 #EXTINF:-1 group-title="Общественные",Россия К
-http://185.46.16.239:8000/Rossiya_K
+http://192.168.1.1:1234/udp/225.77.225.6:5000
 #EXTINF:-1 group-title="Новости",Россия 24
-http://185.46.16.239:8000/Rossiya_24
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Общественные",Россия 1
-http://185.46.16.239:8000/Rossiya_1
+http://192.168.1.1:1234/udp/225.77.225.2:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ
-http://185.46.16.239:8000/TNT
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Общественные",НТВ
-http://185.46.16.239:8000/NTV
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Общественные",Рен ТВ
-http://185.46.16.239:8000/REN_TV
+http://192.168.1.1:1234/udp/225.77.225.11:5000
 #EXTINF:-1 group-title="Познавательные",Моя планета HD
-http://185.46.16.239:8000/Planeta_HD
+http://192.168.1.1:1234/udp/225.33.23.58:5000
 #EXTINF:-1 group-title="Познавательные",Доктор
 http://185.46.16.239:8000/Doktor
 #EXTINF:-1 group-title="Познавательные",Живая планета
-http://185.46.16.239:8000/Zhivaya_Planeta
+http://192.168.1.1:1234/udp/225.33.23.165:5000
 #EXTINF:-1 group-title="Познавательные",Наука 2.0
 http://185.46.16.239:8000/Nauka_2.0
 #EXTINF:-1 group-title="Познавательные",История
-http://185.46.16.239:8000/Istoriya
+http://192.168.1.1:1234/udp/225.33.23.86:5000
 #EXTINF:-1 group-title="Познавательные",РЖД ТВ
 http://185.46.16.239:8000/Nat_Geo_Wild_HD
 #EXTINF:-1 group-title="Общественные",Звезда
-http://185.46.16.239:8000/Zvezda
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Кино и сериалы",ТВ3
-http://185.46.16.239:8000/TV3
+http://192.168.1.1:1234/udp/225.77.225.15:5000
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://185.46.16.239:8000/STS
+http://192.168.1.1:1234/udp/225.77.225.13:5000
 #EXTINF:-1 group-title="Общественные",ОТР
 http://185.46.16.239:8000/OTR
 #EXTINF:-1 group-title="Общественные",МИР
-http://185.46.16.239:8000/Mir
-#EXTINF:-1 group-title="Общественные",Домашний
-http://185.46.16.239:8000/Domashniy
+http://192.168.1.1:1234/udp/225.77.225.18:5000
 #EXTINF:-1 group-title="Развлекательные",Пятница
-http://185.46.16.239:8000/Pyatnitsa
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Религиозные",Спас
-http://185.46.16.239:8000/Spas
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Религиозные",Союз
-http://185.46.16.239:8000/Soyuz
+http://192.168.1.1:1234/udp/225.33.23.151:5000
 #EXTINF:-1 group-title="Познавательные",Драйв
-http://185.46.16.239:8000/Drayv
+http://192.168.1.1:1234/udp/225.33.23.148:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский иллюзион
-http://185.46.16.239:8000/Russkiy_Illyuzion
+http://192.168.1.1:1234/udp/225.33.23.23:5000
 #EXTINF:-1 group-title="Кино и сериалы",Иллюзион+
-http://185.46.16.239:8000/Illyuzion+
+http://192.168.1.1:1234/udp/225.33.23.22:5000
 #EXTINF:-1 group-title="Кино и сериалы",Кино ТВ
-http://185.46.16.239:8000/Kino_TV
+http://192.168.1.1:1234/udp/225.33.53.85:5000
 #EXTINF:-1 group-title="Кино и сериалы",Еврокино
-http://185.46.16.239:8000/Yevrokino
-#EXTINF:-1 group-title="Детские",НАШЕ НОВОЕ КИНО
-http://185.46.16.239:8000/1Nickelodeon
+http://192.168.1.1:1234/udp/225.33.23.37:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский роман
-http://185.46.16.239:8000/Russkiy_roman
+http://192.168.1.1:1234/udp/225.33.53.69:5000
 #EXTINF:-1 group-title="Кино и сериалы",Cinema
 http://185.46.16.239:8000/Cinema
 #EXTINF:-1 group-title="Кино и сериалы",Кинокомедия
-http://185.46.16.239:8000/Fox_HD
+http://192.168.1.1:1234/udp/225.33.23.25:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киномикс
-http://185.46.16.239:8000/Fox_Life_HD
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Музыкальные",МузТВ
-http://185.46.16.239:8000/Muz_TV
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Музыкальные",Шансон ТВ
-http://185.46.16.239:8000/Shanson
+http://192.168.1.1:1234/udp/225.33.23.118:5000
 #EXTINF:-1 group-title="Музыкальные",ТНТ Music
-http://185.46.16.239:8000/Nashe_TV
-#EXTINF:-1 group-title="Детские",КАРУСЕЛЬ
-http://185.46.16.239:8000/1Karusel
-#EXTINF:-1 group-title="Детские",Уникум
-http://185.46.16.239:8000/1Detskiy
-#EXTINF:-1 group-title="Детские",Мульт
-http://185.46.16.239:8000/1Mult
-#EXTINF:-1 group-title="Детские",Мульт HD
-http://185.46.16.239:8000/1Mir_24
-#EXTINF:-1 group-title="Детские",В гостях у сказки HD
-http://185.46.16.239:8000/1V_gostyakh_u_skazki
-#EXTINF:-1 group-title="Детские",Супергерои
-http://185.46.16.239:8000/1National_Geographic_HD
-#EXTINF:-1 group-title="Детские",Ani
-http://185.46.16.239:8000/1Ani
+http://192.168.1.1:1234/udp/225.33.23.114:5000
 #EXTINF:-1 group-title="Новости", РБК (2)
 http://t1.tv.kvant-telecom.ru:8080/rbk/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Новости", ОСН
 https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 group-title="Новости", ЛДПР ТВ
-http://46.46.143.222:1935/live/ldpr.stream_480p/playlist.m3u8
+http://192.168.1.1:1234/udp/225.33.23.177:5000
 #EXTINF:-1 group-title="Новости", ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 #EXTINF:-1 group-title="Новости", RT News
 http://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8
 #EXTINF:-1 group-title="Познавательные", RTД
-https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+http://192.168.1.1:1234/udp/225.33.53.54:5000
 #EXTINF:-1 group-title="Познавательные", RTД (2)
 https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8
 #EXTINF:-1 group-title="Новости", 360 (2)
 https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
 #EXTINF:-1 group-title="Новости", 360 Новости
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
+http://192.168.1.1:1234/udp/225.33.53.71:5000
 #EXTINF:-1 group-title="Новости", 360 Новости (3)
 https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/2.m3u8
 #EXTINF:-1 group-title="Новости", Известия
@@ -1490,7 +1330,7 @@ https://streaming.televizor-24-tochka.ru/live/213.m3u8
 #EXTINF:-1 group-title="Новости", НТВ Мир (4)
 https://stream8.cinerama.uz/1434/index.m3u8
 #EXTINF:-1 group-title="Новости", Euronews
-https://stream8.cinerama.uz/1024/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.6:5000
 #EXTINF:-1 group-title="Познавательные", Аква
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
 #EXTINF:-1 group-title="Новости", Эхо
@@ -1502,77 +1342,73 @@ http://s20441.cdn.ngenix.net/hls/CH_R49_MGTK/variant.m3u8
 #EXTINF:-1 tvg-id="krik-tv" tvg-logo="https://iptvx.one/picons/krik-tv.png" group-title="Региональные" ,Крик ТВ
 http://cdn-01.bonus-tv.ru/kriktv_edge/index.m3u8
 #EXTINF:-1 tvg-id="mir-24" tvg-logo="https://iptvx.one/picons/mir24.png" group-title="Новости" ,Мир 24 HD
-http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/tracks-v1a1/mono.m3u8
+http://192.168.1.1:1234/udp/225.33.23.13:5000
 #EXTINF:-1 tvg-id="pro-business" tvg-logo="https://iptvx.one/picons/pro-business.png" group-title="Новости",Про бизнес
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="rbk" tvg-logo="https://iptvx.one/picons/rbk.png" group-title="Новости" ,РБК HD
 http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
 #EXTINF:-1 group-title="Общественные",ПЕРВЫЙ КАНАЛ
-http://31.210.208.171:8080/1kanal/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.1:5000
 #EXTINF:-1 group-title="Общественные",РЕН ТВ
-http://31.210.208.171:8080/ren/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.11:5000
 #EXTINF:-1 group-title="Общественные",РОССИЯ 1
-http://31.210.208.171:8080/russia1/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.2:5000
 #EXTINF:-1 group-title="Новости",РОССИЯ 24
-http://31.210.208.171:8080/russia24/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.7:5000
 #EXTINF:-1 group-title="Общественные",НТВ
-http://31.210.208.171:8080/ntv/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.4:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ
-http://31.210.208.171:8080/tnt/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.19:5000
 #EXTINF:-1 group-title="Развлекательные",ТНТ4
-http://31.210.208.171:8080/tnt4/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.226:5000
 #EXTINF:-1 group-title="Общественные",Россия К
-http://31.210.208.171:8080/russiak/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.6:5000
 #EXTINF:-1 group-title="Познавательные",ИСТОРИЯ
-http://31.210.208.171:8080/istoriya/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.86:5000
 #EXTINF:-1 group-title="Познавательные",Viasat Explore
-http://31.210.208.171:8080/viju_explore/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.65:5000
 #EXTINF:-1 group-title="Познавательные",Viasat History
-http://31.210.208.171:8080/viju_history/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.64:5000
 #EXTINF:-1 group-title="Познавательные",Загородная жизнь
 http://31.210.208.171:8080/zagorodnaya_zhizn/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Познавательные",Живая планета
-http://31.210.208.171:8080/zhivaya_planeta/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.165:5000
 #EXTINF:-1 group-title="Развлекательные",2x2
-http://31.210.208.171:8080/2x2/index.m3u8?token=+W2MSER
+http://176.118.197.101/2x2/index.m3u8
 #EXTINF:-1 group-title="Общественные",Пятый канал
 http://31.210.208.171:8080/5kanal/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",FAN
-http://31.210.208.171:8080/fan/1index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Новости",RT
 http://31.210.208.171:8080/rt/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",SHOT TV
-http://31.210.208.171:8080/shottv/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Общественные",ДОМАШНИЙ
-http://31.210.208.171:8080/home/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.240:5000
 #EXTINF:-1 group-title="Кино и сериалы",ДОРАМА
-http://31.210.208.171:8080/dorama/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.237:5000
 #EXTINF:-1 group-title="Кино и сериалы",ЕВРОКИНО
-http://31.210.208.171:8080/evrokino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.37:5000
 #EXTINF:-1 group-title="Музыкальные",ЖАРА
-http://31.210.208.171:8080/jara/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.95:5000
 #EXTINF:-1 group-title="Познавательные",ЖИВИ
-http://31.210.208.171:8080/jivi/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.197:5000
 #EXTINF:-1 group-title="Общественные",ЗВЕЗДА
-http://31.210.208.171:8080/zvezda/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.17:5000
 #EXTINF:-1 group-title="Кино и сериалы",КИНО ТВ
-http://31.210.208.171:8080/kinotv/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.85:5000
 #EXTINF:-1 group-title="Кино и сериалы",КИНОМИКС
-http://31.210.208.171:8080/kinomix/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы",КИНОСЕРИЯ
 http://31.210.208.171:8080/kinoseriya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",КИНОУЖАС
 http://31.210.208.171:8080/kinouzhas/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",НАШЕ НОВОЕ КИНО
-http://31.210.208.171:8080/nashe_novoe_kino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.43:5000
 #EXTINF:-1 group-title="Общественные",МИР
-http://31.210.208.171:8080/mir/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.18:5000
 #EXTINF:-1 group-title="Новости",МИР 24 HD
-http://31.210.208.171:8080/mir24/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.13:5000
 #EXTINF:-1 group-title="Региональные",МОСКВА 24
 http://31.210.208.171:8080/moskva_24/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Музыкальные",НОСТАЛЬГИЯ
-http://31.210.208.171:8080/nostalgiya/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.85:5000
 #EXTINF:-1 group-title="Кино и сериалы",НСТ
 http://31.210.208.171:8080/nst/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Развлекательные",о2тв
@@ -1582,113 +1418,95 @@ http://31.210.208.171:8080/otr/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Новости",РБК
 http://31.210.208.171:8080/rbk/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Развлекательные",САРАФАН
-http://31.210.208.171:8080/sarafan/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.107:5000
 #EXTINF:-1 group-title="Кино и сериалы",Cinema
 http://31.210.208.171:8080/cinema/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",Дом кино
-http://31.210.208.171:8080/dom_kino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.33:5000
 #EXTINF:-1 group-title="Кино и сериалы",Индия
 http://31.210.208.171:8080/indiya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",Кинеко HD
 http://31.210.208.171:8080/kineko/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",Киносемья
-http://31.210.208.171:8080/kinofamily/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.106:5000
 #EXTINF:-1 group-title="Кино и сериалы",Кинохит
-http://31.210.208.171:8080/kinohit/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.105:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киноман
 http://31.210.208.171:8080/kinoman/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",Кинокомедия
-http://31.210.208.171:8080/kinokomedia/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.25:5000
 #EXTINF:-1 group-title="Кино и сериалы",Киносвидание
-http://31.210.208.171:8080/kinosvidanie/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.107:5000
 #EXTINF:-1 group-title="Кино и сериалы",Комедия
-http://31.210.208.171:8080/komedia/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.166:5000
 #EXTINF:-1 group-title="Кино и сериалы",Любимое кино
-http://31.210.208.171:8080/lubimoe_kino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.173:5000
 #EXTINF:-1 group-title="Кино и сериалы",Мосфильм. Золотая коллекция
 http://31.210.208.171:8080/mosfilm/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",Мужское кино
-http://31.210.208.171:8080/muzhskoe_kino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.41:5000
 #EXTINF:-1 group-title="Кино и сериалы",Родное кино
-http://31.210.208.171:8080/rodnoe_kino/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.42:5000
 #EXTINF:-1 group-title="Кино и сериалы",Русский роман
-http://31.210.208.171:8080/russian_roman/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.69:5000
 #EXTINF:-1 group-title="Общественные",Красная линия
-http://31.210.208.171:8080/krasnaya_liniya/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.15:5000
 #EXTINF:-1 group-title="Религиозные",СПАС
-http://31.210.208.171:8080/spas/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.12:5000
 #EXTINF:-1 group-title="Развлекательные",СТС
-http://31.210.208.171:8080/sts/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.13:5000
 #EXTINF:-1 group-title="Новости",360 HD
-http://31.210.208.171:8080/360_HD/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.44:5000
 #EXTINF:-1 group-title="Познавательные",Авто 24
 http://31.210.208.171:8080/avto_24/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Познавательные",Авто Плюс
-http://31.210.208.171:8080/avto_plus/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.149:5000
 #EXTINF:-1 group-title="Познавательные",Кто есть кто
 http://31.210.208.171:8080/kto_est_kto/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Познавательные",Кухня ТВ
 http://31.210.208.171:8080/kuhnya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Развлекательные",КВН ТВ
-http://31.210.208.171:8080/kvn_tv/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.168:5000
 #EXTINF:-1 group-title="Познавательные",Наша тема
 http://31.210.208.171:8080/nasha_tema/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Познавательные",Оружие
-http://31.210.208.171:8080/oruzhie/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Познавательные",Пес и ко
-http://31.210.208.171:8080/pes_i_ko/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.88:5000
 #EXTINF:-1 group-title="Развлекательные",Пятница
-http://31.210.208.171:8080/piatnica/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.16:5000
 #EXTINF:-1 group-title="Познавательные",Психология 21
 http://31.210.208.171:8080/psihologiya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Общественные",Время
 http://31.210.208.171:8080/vremya/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Развлекательные",Ювелирочка
-http://31.210.208.171:8080/yuvelirochka/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.8:5000
 #EXTINF:-1 group-title="Познавательные",Зоопарк
 http://31.210.208.171:8080/zoopark/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы",ТВ3
-http://31.210.208.171:8080/tv3/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.15:5000
 #EXTINF:-1 group-title="Общественные",ТВЦ
 http://31.210.208.171:8080/tvc/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Познавательные",ТЕЛЕКАФЕ
 http://31.210.208.171:8080/telecafe/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Развлекательные",ЧЕ
-http://31.210.208.171:8080/che/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.225:5000
 #EXTINF:-1 group-title="Развлекательные",Ю
-http://31.210.208.171:8080/u/index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",ANI
-http://31.210.208.171:8080/ani/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",СОЛНЦЕ
-http://31.210.208.171:8080/solnce/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",Мультимузыка
-http://31.210.208.171:8080/mult_i_muzika/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",МУЛЬТ HD
-http://31.210.208.171:8080/mult_HD/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",Мама
-http://31.210.208.171:8080/mama/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",КАРУСЕЛЬ
-http://31.210.208.171:8080/karusel/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",В гостях у сказки
-http://31.210.208.171:8080/v_gostyah_u_skazki/1index.m3u8?token=+W2MSER
-#EXTINF:-1 group-title="Детские",TIJI
-http://31.210.208.171:8080/tiji/1index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.222:5000
 #EXTINF:-1 group-title="Музыкальные",МузТВ
-http://31.210.208.171:8080/muztv/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.77.225.20:5000
 #EXTINF:-1 group-title="Музыкальные",RU.TV
-http://31.210.208.171:8080/ru_tv/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.83:5000
 #EXTINF:-1 group-title="Спортивные",Матч! Арена
-http://31.210.208.171:8080/match_arena/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.3:5000
 #EXTINF:-1 group-title="Спортивные",МАТЧ! ИГРА
-http://31.210.208.171:8080/match_igra/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.53.61:5000
 #EXTINF:-1 group-title="Спортивные",Матч! Боец
-http://31.210.208.171:8080/match_boec/index.m3u8?token=+W2MSER
+http://192.168.1.1:1234/udp/225.33.23.150:5000
 #EXTINF:-1 group-title="Спортивные",Матч! Страна
 http://31.210.208.171:8080/match_strana/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Спортивные",MMA-TV.COM
-http://31.210.208.171:8080/mma_tv/index.m3u8?token=+W2MSER
+https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Спортивные",KHL
-http://31.210.208.171:8080/khl/index.m3u8?token=+W2MSER
+http://31.148.48.15/KHL_TV/index.m3u8
 #EXTINF:-1 group-title="Спортивные",БОКС ТВ
 http://31.210.208.171:8080/box_tv/index.m3u8?token=+W2MSER
 #EXTINF:-1 group-title="Кино и сериалы", .Red (2)
@@ -1698,13 +1516,13 @@ http://89.33.29.115:8080/SET/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Кинеко
 http://iptv.mega.net.ru:8888/FOX/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Дорама
-https://stream8.cinerama.uz/1273/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.237:5000
 #EXTINF:-1 group-title="Кино и сериалы", Дорама (3)
 http://89.33.29.115:8080/dorama_hd/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", OVAA
 http://tv.tuva.ru/ovaa/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Viju+ Comedy
-https://stream8.cinerama.uz/1061/index.m3u8
+http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Amedia 1
 http://stream.mcquack.net/117/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Amedia 1 (2)
@@ -1714,7 +1532,7 @@ http://flussonic.mkpnet.ru/tv-cad19a32f4a82824/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Amedia 2 (2)
 http://iptv.mega.net.ru:8888/A2/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Amedia Premium
-http://stream.mcquack.net/151/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.30:5000
 #EXTINF:-1 group-title="Кино и сериалы", Amedia Premium (2)
 http://iptv.mega.net.ru:8888/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Viasat Kino Comedy
@@ -1722,21 +1540,21 @@ http://ukr2.ukrainske.tv/493/video.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Viasat Epic Drama
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Start World
-http://89.33.29.115:8080/START_World_HD/index.m3u8
+https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Кино и сериалы", Ретро (2)
 https://stream8.cinerama.uz/1047/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", День победы
 http://iptv.mega.net.ru:8888/Den_pobedy_hd/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Star Cinema
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+http://192.168.1.1:1234/udp/225.33.53.109:5000
 #EXTINF:-1 group-title="Кино и сериалы", Комедия (3)
 http://192.162.64.99:5100/play/a02k/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киномикс
-https://stream8.cinerama.uz/1233/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.40:5000
 #EXTINF:-1 group-title="Кино и сериалы", Киносвидание (2)
 https://stream8.cinerama.uz/1203/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киносемья
-https://stream8.cinerama.uz/1234/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.106:5000
 #EXTINF:-1 group-title="Кино и сериалы", Киносемья (3)
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Киносезон
@@ -1744,19 +1562,19 @@ https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", КиноМеню
 https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Родное кино
-https://stream8.cinerama.uz/1052/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.42:5000
 #EXTINF:-1 group-title="Кино и сериалы", Наше новое кино
-https://stream8.cinerama.uz/1051/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.43:5000
 #EXTINF:-1 group-title="Кино и сериалы", Кинопоказ
 https://stream8.cinerama.uz/1057/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Hollywood
-https://stream8.cinerama.uz/1443/index.m3u8
+http://31.148.48.15/MGM_HD/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Hollywood (2)
 http://iptv.mega.net.ru:8888/Hollywood/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Иллюзион+ (2)
 http://iptv.mega.net.ru:8888/Illuzion_/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Русский Иллюзион
-http://89.33.29.115:8080/Russkiy_illyuzion/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.23:5000
 #EXTINF:-1 group-title="Кино и сериалы", Индийское кино
 https://stream8.cinerama.uz/1060/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Индия
@@ -1778,7 +1596,7 @@ http://77.232.131.211/Sapfir/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Сапфир (2)
 http://iptv.mega.net.ru:8888/Fox_Life/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Bollywood
-https://stream8.cinerama.uz/1444/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.56:5000
 #EXTINF:-1 group-title="Кино и сериалы", Bollywood (2)
 http://iptv.mega.net.ru:8888/Bollywood_HD/index.m3u8
 #EXTINF:-1 group-title="Кино и сериалы", Классика Кино
@@ -1788,15 +1606,15 @@ https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hC
 #EXTINF:-1 group-title="Кино и сериалы", Plan B
 http://iptv.mega.net.ru:8888/plan_b_hd/index.m3u8
 #EXTINF:-1 tvg-id="sony-tv" tvg-logo="https://iptvx.one/picons/sony.png" group-title="Кино и сериалы" ,.red
-http://192.162.64.99:5100/play/a037/index.m3u8
+http://5.188.159.128:8070/RED/index.m3u8
 #EXTINF:-1 tvg-id="amedia1" tvg-logo="https://iptvx.one/picons/amedia1.png" group-title="Кино и сериалы" ,Amedia 1
 http://iptv.mega.net.ru:8888/A1/index.m3u8
 #EXTINF:-1 tvg-id="hollywood-hd" tvg-logo="https://iptvx.one/picons/hollywood-hd.png" group-title="Кино и сериалы" ,HollywooD HD
-http://iptv.mega.net.ru:8888/Hollywood_HD/index.m3u8
+http://31.148.48.15/MGM_HD/index.m3u8
 #EXTINF:-1 tvg-id="horrortv" tvg-logo="https://iptvx.one/picons/hustler-tv.png" group-title="Кино и сериалы" ,Horror TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/93dc292b-cbcf-4988-ab97-94feced4c14b/manifest.m3u8
 #EXTINF:-1 tvg-id="kino-24" tvg-logo="https://iptvx.one/picons/kino-24.png" group-title="Кино и сериалы",Kino 24
-http://192.162.64.99:5200/play/a01w/index.m3u8
+http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
 #EXTINF:-1  tvg-id="denpobedy" tvg-logo="https://iptvx.one/picons/denpobedy.png" group-title="Кино и сериалы",День Победы HD
 https://streaming.thestream.cyou/live/44-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="kino-bez-granic" tvg-logo="https://iptvx.one/picons/kino-bez-granic.png" group-title="Кино и сериалы" ,Кино без границ
@@ -1804,15 +1622,15 @@ http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="kinosezon" tvg-logo="https://iptvx.one/picons/kinosezon.png" group-title="Кино и сериалы" ,КиноСезон
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 #EXTINF:-1 tvg-id="russky-bestseller" tvg-logo="https://iptvx.one/picons/russky-bestseller.png" group-title="Кино и сериалы" ,Русский бестселлер
-http://192.162.64.99:5100/play/a020/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.50:5000
 #EXTINF:-1 tvg-id="russky-detektiv" tvg-logo="https://iptvx.one/picons/russky-detektiv.png" group-title="Кино и сериалы" ,Русский детектив
-http://192.162.64.99:5100/play/a021/index.m3u8
+http://192.168.1.1:1234/udp/225.33.23.51:5000
 #EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://iptvx.one/picons/russky-illuzion.png" group-title="Кино и сериалы" ,Русский Иллюзион
-http://fs.uplink.kz/russkiy_illusion/tracks-v1a1/mono.ts.m3u8?token=onlinetv
+http://192.168.1.1:1234/udp/225.33.23.23:5000
 #EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://iptvx.one/picons/russky-roman.png" group-title="Кино и сериалы" ,Русский роман
-http://192.162.64.99:5100/play/a022/index.m3u8
+http://192.168.1.1:1234/udp/225.33.53.69:5000
 #EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы" ,Дом Кино
-https://streaming.televizor-24-tochka.ru/live/44.m3u8
+http://192.168.1.1:1234/udp/225.33.23.33:5000
 #EXTINF:-1 group-title="Кинозалы", Шоу Бенни Хилла
 https://lbgo.bozztv.com/07/ushba62/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Retrovision
@@ -1831,4 +1649,3 @@ https://lbgo.bozztv.com/07/ushba-rfilrms-c/index.m3u8
 https://lbgo.bozztv.com/07/ushba-rfilrms-d/index.m3u8
 #EXTINF:-1 group-title="Кинозалы", Кинозалы 7
 https://lbgo.bozztv.com/07/ushba-rfilrms-e/index.m3u8
-#EXTINF:-1 group-title="Кин
